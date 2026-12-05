@@ -7,7 +7,7 @@ require (
 	github.com/golem-mc/golem v0.2.0
 	github.com/google/pprof v0.0.0-20261202234627-4b15199a2382
 	github.com/magiconair/properties v1.18.13
-	github.com/shirou/gopsutil/v4 v4.26.10
+	github.com/shirou/gopsutil/v4 v4.26.11
 	google.golang.org/protobuf v1.36.12
 )
 
