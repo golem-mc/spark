@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.1](https://github.com/golem-mc/spark/compare/v0.1.0...v0.1.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/google/pprof digest to 4b15199 ([#38](https://github.com/golem-mc/spark/issues/38)) ([0c23606](https://github.com/golem-mc/spark/commit/0c2360662c6c3b4ef8151182f2a6b32935b99076))
+* **deps:** update module github.com/golem-mc/golem to v0.2.0 ([#33](https://github.com/golem-mc/spark/issues/33)) ([2b5a091](https://github.com/golem-mc/spark/commit/2b5a0913a49a4c155495f388a4f8ab7c0b89cee1))
+* **deps:** update module github.com/shirou/gopsutil/v4 to v4.26.11 ([#39](https://github.com/golem-mc/spark/issues/39)) ([796fdaa](https://github.com/golem-mc/spark/commit/796fdaa4843b14adcdcd352cf48cbf1a40ff3ba5))
+
 ## 0.1.0 (2026-11-21)
 
 
