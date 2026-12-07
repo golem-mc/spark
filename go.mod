@@ -3,7 +3,7 @@ module github.com/golem-mc/spark
 go 1.27.4
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/golem-mc/golem v0.2.0
 	github.com/google/pprof v0.0.0-20261202234627-4b15199a2382
 	github.com/magiconair/properties v1.18.13
