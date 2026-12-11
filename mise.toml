@@ -66,7 +66,7 @@ run = "tools/launcher.sh"
 
 [tasks."gen:proto"]
 description = "Generate internal/sparkproto from spark's .proto files in proto/"
-tools = { protoc = "36.2" }
+tools = { protoc = "37.0" }
 run = '''
 bin=$(mktemp -d)
 trap 'rm -rf "$bin"' EXIT
