@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/coder/websocket v1.8.17
 	github.com/golem-mc/golem v0.2.0
-	github.com/google/pprof v0.0.0-20261229172543-bc282936bd86
+	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f
 	github.com/magiconair/properties v1.18.13
 	github.com/shirou/gopsutil/v4 v4.26.11
 	google.golang.org/protobuf v1.36.12
