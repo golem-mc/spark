@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.1.1](https://github.com/golem-mc/spark/compare/v0.1.0...v0.1.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/google/pprof digest to 4b15199 ([#38](https://github.com/golem-mc/spark/issues/38)) ([0c23606](https://github.com/golem-mc/spark/commit/0c2360662c6c3b4ef8151182f2a6b32935b99076))
+* **deps:** update github.com/google/pprof digest to 5a52a5d ([#54](https://github.com/golem-mc/spark/issues/54)) ([958206e](https://github.com/golem-mc/spark/commit/958206ee9a2ddbbabf253073c34297a4a5b7f118))
+* **deps:** update github.com/google/pprof digest to 5fc685c ([#41](https://github.com/golem-mc/spark/issues/41)) ([113ebcb](https://github.com/golem-mc/spark/commit/113ebcbd561bac14a9e309c372875d6b662720c6))
+* **deps:** update github.com/google/pprof digest to 6a9d7e0 ([#52](https://github.com/golem-mc/spark/issues/52)) ([6d5f1d1](https://github.com/golem-mc/spark/commit/6d5f1d19ae024b8e6c686e5591a9f54d957f69a1))
+* **deps:** update github.com/google/pprof digest to 86669d4 ([#46](https://github.com/golem-mc/spark/issues/46)) ([00ed6f7](https://github.com/golem-mc/spark/commit/00ed6f7c19d9e6123b9c7f4b0e2c340c1310676a))
+* **deps:** update github.com/google/pprof digest to a146631 ([#47](https://github.com/golem-mc/spark/issues/47)) ([3af0f9e](https://github.com/golem-mc/spark/commit/3af0f9e77a12dfab0c4b1bda09fb121ab55bbf8d))
+* **deps:** update github.com/google/pprof digest to bc28293 ([#55](https://github.com/golem-mc/spark/issues/55)) ([763a4e0](https://github.com/golem-mc/spark/commit/763a4e054f2fd5dfaf6d5f767e85d1de37ba9842))
+* **deps:** update github.com/google/pprof digest to ca7c90a ([#48](https://github.com/golem-mc/spark/issues/48)) ([d9471bf](https://github.com/golem-mc/spark/commit/d9471bfea57f3b07f23c0ef6b95cb2ca12bdf453))
+* **deps:** update github.com/google/pprof digest to d7239a2 ([#56](https://github.com/golem-mc/spark/issues/56)) ([3e40939](https://github.com/golem-mc/spark/commit/3e409390013e7672e242c148b9371bfe43ae9e28))
+* **deps:** update module github.com/coder/websocket to v1.8.16 ([#42](https://github.com/golem-mc/spark/issues/42)) ([7490dfb](https://github.com/golem-mc/spark/commit/7490dfb0818dfab9617f5382f997fd42a8f63920))
+* **deps:** update module github.com/coder/websocket to v1.8.17 ([#50](https://github.com/golem-mc/spark/issues/50)) ([076d978](https://github.com/golem-mc/spark/commit/076d97821675cfff6263e914b99c4674c371fab4))
+* **deps:** update module github.com/golem-mc/golem to v0.2.0 ([#33](https://github.com/golem-mc/spark/issues/33)) ([2b5a091](https://github.com/golem-mc/spark/commit/2b5a0913a49a4c155495f388a4f8ab7c0b89cee1))
+* **deps:** update module github.com/shirou/gopsutil/v4 to v4.26.11 ([#39](https://github.com/golem-mc/spark/issues/39)) ([796fdaa](https://github.com/golem-mc/spark/commit/796fdaa4843b14adcdcd352cf48cbf1a40ff3ba5))
+
 ## 0.1.0 (2026-11-21)
 
 
